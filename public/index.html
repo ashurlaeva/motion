@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#171720">
+  <meta name="description" content="MOTION — learn programming by building real projects.">
+  <title>MOTION — Think it. Code it. Make it.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Inter:wght@400;500;600;700&family=Sora:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <div id="app">
+    <header class="topbar">
+      <a class="brand" href="#" data-view="home"><span class="brand-mark">M</span><span>MOTION<span class="brand-dot">.</span></span></a>
+      <nav class="desktop-nav">
+        <a href="#paths" data-scroll="paths" data-i18n="navPaths">Learning paths</a>
+        <a href="#projects" data-scroll="projects" data-i18n="navProjects">Projects</a>
+        <a href="#about" data-scroll="about" data-i18n="navAbout">About</a>
+      </nav>
+      <div class="top-actions">
+        <button class="language-btn" id="languageToggle">RU</button>
+        <div id="authActions"><button class="btn btn-ghost" data-view="login" data-i18n="login">Log in</button><button class="btn btn-primary" data-view="signup" data-i18n="getStarted">Get started <span>↗</span></button></div>
+        <div id="userActions" class="hidden"><button class="btn btn-ghost" data-view="dashboard" id="navDashboard">Dashboard</button><button class="avatar" id="avatarButton">M</button></div>
+      </div>
+      <button class="mobile-menu" id="mobileMenu" aria-label="Open menu">☰</button>
+    </header>
+    <main id="viewRoot"></main>
+    <footer class="footer"><a class="brand" href="#" data-view="home"><span class="brand-mark">M</span><span>MOTION<span class="brand-dot">.</span></span></a><span data-i18n="footerLine">Built through curiosity. Powered by practice.</span><span class="mono">© 2026 MOTION</span></footer>
+  </div>
+  <div id="toast" class="toast" role="status"></div>
+  <script src="https://cdn.jsdelivr.net/pyodide/v0.26.4/full/pyodide.js"></script>
+  <script src="/app.js"></script>
+</body>
+</html>
